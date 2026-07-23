@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  --color-surface: #0c0f14;
+  --color-surface-elevated: #141922;
+  --color-border: #252b36;
+  --color-muted: #8b95a8;
+  --color-accent: #2dd4bf;
+  --color-accent-dim: #0f766e;
+  --color-warm: #fb7185;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply m-0 min-h-screen bg-[var(--color-surface)] text-zinc-100 antialiased;
+  font-family: var(--font-sans);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(45, 212, 191, 0.12), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(251, 113, 133, 0.08), transparent);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.glass {
+  @apply border border-[var(--color-border)] bg-[var(--color-surface-elevated)]/80 backdrop-blur-xl;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 text-sm text-zinc-100 outline-none transition focus:border-[var(--color-accent)] focus:ring-2 focus:ring-teal-500/20;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--color-accent)] px-5 py-2.5 text-sm font-semibold text-[var(--color-surface)] transition hover:brightness-110 active:scale-[0.98];
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--color-border)] px-5 py-2.5 text-sm font-medium text-zinc-200 transition hover:border-zinc-500 hover:bg-white/5;
+}
