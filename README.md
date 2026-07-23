@@ -83,3 +83,4 @@ Open **http://localhost:5173**
 ## API base
 
 `http://localhost:5001/api` — proxied through Vite in development.
+# Novamart
